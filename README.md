@@ -29,6 +29,20 @@ My goal is to strengthen programming fundamentals and develop efficient solution
 | Sorting and Searching | Common algorithms |
 | Coding Problems | Programming challenges |
 
+## DSA Implementations
+
+| Problem | Topic | Time Complexity |
+|---|---|---|
+| Second Largest Element | Arrays | O(n) |
+| Anagram Check | Strings | O(n log n) |
+| Binary Search | Searching | O(log n) |
+| Character Frequency | HashMap | O(n) expected |
+| Balanced Parentheses | Stack | O(n) |
+| Reverse Linked List | Linked List | O(n) |
+
+Each implementation includes a Java solution and
+a sample execution demonstrating the expected output.
+
 ## Repository Structure
 
 ```text
